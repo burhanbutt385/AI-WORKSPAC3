@@ -1,0 +1,29 @@
+{
+  "name": "ai-workspace-frontend",
+  "version": "1.0.0",
+  "description": "AI Workspace React SPA built with Vite, Tailwind CSS, React Router, Recharts, and Lucide Icons",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^3.10.0",
+    "axios": "^1.13.2",
+    "jspdf": "^2.5.2",
+    "lucide-react": "^1.4.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.56.4",
+    "react-router-dom": "^7.6.0",
+    "recharts": "^2.15.3",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17"
+  }
+}
